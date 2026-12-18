@@ -1,7 +1,10 @@
 # Jaundics
 jaundics project
 Step 1 – Let's begin
+
+
 1. Development architecture
+   
    Component	         Selection
   OS	             -   Windows 11
   Language	       -   Python 3.12
@@ -13,6 +16,9 @@ Step 1 – Let's begin
   Visualization    -	 Matplotlib
 
 Our structure will look like this:
+
+
+
 ScleraAI/
 │
 ├── dataset/
