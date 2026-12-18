@@ -108,18 +108,20 @@ Future clinical evaluation will require genuine eye images with reliable clinica
 
 <img width="1780" height="2152" alt="image" src="https://github.com/user-attachments/assets/7124f369-b37b-43e4-aa6e-a7c06a58cf0f" />
 
-2. Explanation of each layer
-Layer	                  Responsibility	                   Technology
-1.Dataset generation	 Generate artificial eye images	    AI image generation
-2.Dataset management	 Store and validate images	          Python, Pillow
-3.Preprocessing	       Resize, normalize, quality check    OpenCV
-4.Eye detection	       Locate eye region	                MediaPipe
-5.Sclera extraction	    Extract white-eye region	          OpenCV
-6.Feature extraction	 Calculate colour features	             NumPy
-7.Model training	       Train classification model	       Scikit-learn
-8.Evaluation	          Evaluate model performance	       Scikit-learn
-9.Backend	             Handle prediction requests          FastAPI
-10.Frontend	                User interaction	                HTML, CSS, JS
+## 2. Explanation of Each Layer
+
+| No. | Layer | Responsibility | Technology |
+|:---:|---|---|---|
+| 1 | Dataset Generation | Generate artificial eye images | AI Image Generation |
+| 2 | Dataset Management | Store, organise and validate images | Python, Pillow |
+| 3 | Preprocessing | Resize images, normalize pixel values and check image quality | OpenCV |
+| 4 | Eye Detection | Locate the eye region | MediaPipe |
+| 5 | Sclera Extraction | Extract the white-eye region (sclera) | OpenCV |
+| 6 | Feature Extraction | Calculate colour features and numerical values | NumPy |
+| 7 | Model Training | Train classification models using extracted features | Scikit-learn |
+| 8 | Model Evaluation | Evaluate model performance using classification metrics | Scikit-learn |
+| 9 | Backend | Handle image uploads and prediction requests | FastAPI |
+| 10 | Frontend | Provide the user interface and display results | HTML, CSS, JavaScript |
 
 
 Final project technology architecture
