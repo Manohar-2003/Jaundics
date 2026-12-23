@@ -1,8 +1,8 @@
-'''
+
 from pathlib import Path
 from PIL import Image
 
-dataset_path = Path("dataset/synthetic")
+dataset_path = Path("C:/Users/bvsmr/Downloads/Education/sclera/dataset/web_sourced")
 
 for category in ["normal", "simulated_yellow"]:
     folder = dataset_path / category
@@ -24,13 +24,13 @@ for category in ["normal", "simulated_yellow"]:
 
         except Exception as error:
             print(f"ERROR: {file.name} - {error}")
-'''
 
+'''
 import cv2
 from pathlib import Path
 
 image_path = Path(
-    r"C:\Users\bvsmr\OneDrive\Pictures\Camera Roll 1\WIN_20261221_12_21_00_Pro.jpg"
+    r"C:/Users/bvsmr/Downloads/Education/sclera/dataset/web_sourced"
 )
 
 # Check whether the file exists
@@ -91,3 +91,4 @@ print("\nPress any key to close the image window.")
 
 cv2.waitKey(0)
 cv2.destroyAllWindows()
+'''

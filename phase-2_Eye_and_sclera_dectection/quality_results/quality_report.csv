@@ -1,0 +1,3 @@
+image_name,source_type,eye_name,width,height,sharpness,brightness,contrast,glare_ratio,status,reason,sclera_visibility
+camera_capture,Camera,eye_1,107,63,52.45,68.53,18.4,0.0,REJECTED,Insufficient resolution; Low contrast,Manual inspection required
+camera_capture,Camera,eye_2,97,56,39.68,59.36,15.75,0.0,REJECTED,Insufficient resolution; Image is too blurry; Image is too dark; Low contrast,Manual inspection required

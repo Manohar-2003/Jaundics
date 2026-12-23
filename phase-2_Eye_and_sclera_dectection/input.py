@@ -1,0 +1,1 @@
+print("C:/Users/bvsmr/OneDrive/Pictures/Camera Roll 1/test_pic.jpg")
