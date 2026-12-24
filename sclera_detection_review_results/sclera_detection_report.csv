@@ -1,0 +1,3 @@
+﻿image_name,width,height,mask_pixels,mask_percentage_of_crop,status,reason
+lefteye_1.jpg,230,104,2135,8.93,MANUALLY_ANNOTATED,Mask painted and saved by user; visually review the overlay
+Right eye_2.jpg,219,114,2134,8.55,MANUALLY_ANNOTATED,Mask painted and saved by user; visually review the overlay

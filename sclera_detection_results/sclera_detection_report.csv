@@ -1,0 +1,3 @@
+﻿image_name,width,height,candidate_pixels,candidate_percentage,status,reason
+lefteye_1.jpg,230,104,2085,35.27,CANDIDATES_FOUND,Approximate candidates found; visual inspection required
+Right eye_2.jpg,219,114,2832,47.77,CANDIDATES_FOUND,Approximate candidates found; visual inspection required
